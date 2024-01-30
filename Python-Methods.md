@@ -16,6 +16,10 @@ Welcome to the RandomNumbers wiki!
 	* 500 Loops: 4.78
 	* 5000 Loops: 14.89
 	* 50000 Loops: 52.78
-
+* Using num.py method
+        * 50 Loops: .57
+        * 500 Loops: 2.19
+        * 5000 Loops: 6.89
+        * 50000 Loops: 20.11
 
 
